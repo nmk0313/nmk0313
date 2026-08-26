@@ -1,9 +1,9 @@
-## Hi there 👋
+Hi there!,
 
-nmk0313/nmk0313 is a repository because its `README.md` (this file) appears on your GitHub profile.
+My name is Tony Nguyen
 
-Here are some ideas to get you started:
+I am a freshman that study Information Technology and Cybersecurity major.
 
 - 🌱 I’m currently learning BSITC
-- 👯 I’m looking to collaborate on Networking
-- 🤔 I’m looking for help with Networking
+- 👯 I’m looking to collaborate on networking
+- 💪 I'm going to code a website that uses in courses and do some local NAS 
